@@ -11,7 +11,7 @@ For an extended tutorial on configuration and customization of `react-querybuild
 - [Custom components that fall back to default components](Custom-components-that-fall-back-to-default-components)
 - [Prevent creation of new rule groups](Prevent-creation-of-new-rule-groups)
 - [Bind variable naming options](Bind-variable-naming-options)
+- [Formatting the query with fewer or additional properties](Formatting-the-query-with-fewer-or-additional-properties)
 <!--
-- [Exporting the query with only certain properties](link)
 - [Don't define custom components inside another function component](link)
 -->
