@@ -12,6 +12,4 @@ For an extended tutorial on configuration and customization of `react-querybuild
 - [Prevent creation of new rule groups](Prevent-creation-of-new-rule-groups)
 - [Bind variable naming options](Bind-variable-naming-options)
 - [Formatting the query with fewer or additional properties](Formatting-the-query-with-fewer-or-additional-properties)
-<!--
-- [Don't define custom components inside another function component](link)
--->
+- [Don't define custom components inside another function component](Don't-define-custom-components-inside-another-function-component)
