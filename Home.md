@@ -16,7 +16,7 @@ For an extended tutorial on configuration and customization of `react-querybuild
 - [Formatting the query with fewer or additional properties](Formatting-the-query-with-fewer-or-additional-properties)
 - [Don't define custom components inside another function component](Don't-define-custom-components-inside-another-function-component)
 
-## Coming soon
+### Coming soon
 
 - Using an array-based value editor with multiple inputs for "between" or "in" operators
   - Date/number range picker
