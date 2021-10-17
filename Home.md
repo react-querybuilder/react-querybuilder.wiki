@@ -6,7 +6,7 @@ For a live demo, [click here](https://react-querybuilder.github.io/react-querybu
 
 For more advanced tips and tricks, explore the pages [linked below](#tips-and-tricks).
 
-For an extended tutorial on configuration and customization of `react-querybuilder`, including information about integrating it with a backend API and advanced reporting components (grids, maps, charts, etc.), check out the /newline course [Building Advanced Admin Reporting in React](https://www.newline.co/courses/building-advanced-admin-reporting-in-react) which is taught by one of this library's maintainers.
+For an extended tutorial on configuration and customization of `react-querybuilder`, including information about integrating it with a backend API and advanced reporting components (grids, maps, charts, etc.), check out the [newline](https://www.newline.co/) course [Building Advanced Admin Reporting in React](https://www.newline.co/courses/building-advanced-admin-reporting-in-react) which is taught by one of this library's maintainers.
 
 ## Tips and tricks
 
@@ -26,5 +26,4 @@ For an extended tutorial on configuration and customization of `react-querybuild
 - Compare fields to other fields
   - [Codesandbox demo](https://codesandbox.io/s/condescending-poincare-sw8tr)
   - [RQB issue #192](https://github.com/react-querybuilder/react-querybuilder/issues/192)
-- Relative dates (“today + 7”, etc.)
-- Some of the tips presented in the /newline course
+- Relative dates ("today + 7", etc.)
